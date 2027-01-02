@@ -1,8 +1,8 @@
-/* Burkindi — fonctionnement hors ligne (service worker), version 1.13.11.
+/* Burkindi — fonctionnement hors ligne (service worker), version 1.13.12.
    La nouvelle version s'installe en arrière-plan puis attend : l'application
    affiche « Nouvelle version disponible » et l'utilisateur choisit le moment
    (message MISE_A_JOUR). Le message VERSION renvoie le numéro de version. */
-const VERSION="1.13.11";
+const VERSION="1.13.12";
 const CACHE="burkindi-"+VERSION;
 const FICHIERS=["./","index.html","manifest.webmanifest","icone-192.png","icone-512.png","icone-masquable-512.png","icone-apple-180.png"];
 
